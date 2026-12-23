@@ -92,6 +92,7 @@ Guardrails are the checks that sit around a language model, screening what goes 
 - [Invariant Guardrails](https://github.com/invariantlabs-ai/invariant) - Rule language that checks agent traces and tool calls for unsafe data flows.
 - [LlamaFirewall](https://github.com/meta-llama/PurpleLlama/tree/main/LlamaFirewall) - Meta framework that scans agent inputs, reasoning and generated code for attacks.
 - [OpenAPPA](https://github.com/archestra-ai/OpenAPPA) - Checks each agent action against a policy on whether data may flow to its destination.
+- [Oversia](https://oversia.ai) - Hosted MCP server where agents ask a person first about payments, sign-ups and contracts.
 - [Pipelock](https://github.com/luckyPipewrench/pipelock) - Agent firewall that scans HTTP, MCP and WebSocket traffic for exfiltration and injection.
 - [Prismor](https://github.com/PrismorSec/prismor) - Self-hosted control plane that watches, holds for approval or blocks agent tool calls.
 - [Sponsio](https://github.com/SponsioLabs/Sponsio) - Checks agent tool calls against stateful rules before they run.
